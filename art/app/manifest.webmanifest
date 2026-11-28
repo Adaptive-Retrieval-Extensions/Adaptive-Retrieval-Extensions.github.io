@@ -1,0 +1,19 @@
+{
+  "name": "ART Viewer",
+  "short_name": "ART",
+  "description": "Open, read and search .art files.",
+  "id": "./viewer.html",
+  "start_url": "./viewer.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {"src": "brand/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "brand/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "brand/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+    {"src": "brand/favicon.svg", "sizes": "any", "type": "image/svg+xml"}
+  ],
+  "file_handlers": [{"action": "./viewer.html", "accept": {"application/vnd.are.art": [".art"]}, "icons": [{"src": "brand/icon-192.png", "sizes": "192x192", "type": "image/png"}]}],
+  "launch_handler": {"client_mode": "focus-existing"}
+}

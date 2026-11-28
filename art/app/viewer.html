@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ART Viewer</title>
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/svg+xml" href="brand/favicon.svg">
+<link rel="alternate icon" href="brand/favicon.ico">
+<link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bar"></div>
+<header>
+  <img src="brand/mark-white.svg" alt="ARE">
+  <span class="name" id="name">ART Viewer</span>
+  <span class="meta" id="meta"></span>
+  <span class="sp"></span>
+  <form class="s hidden" id="search"><input type="text" id="q" placeholder="Search" autocomplete="off" spellcheck="false"><label class="c"><input type="checkbox" id="ci"> Aa</label><label class="c"><input type="checkbox" id="rx"> .*</label><button class="p" type="submit">Find</button></form>
+  <button id="saveTxt" class="hidden">Save as text</button>
+  <button id="newBtn">New .art</button>
+  <button id="openBtn">Open</button>
+</header>
+<main>
+  <div id="doc"><div class="empty" id="empty"><img src="brand/mark-white.svg" alt=""><h1>Open an .art file</h1><p>Drop a file here to read and search it, or drop a text file to create one.</p><div class="drop" id="drop">Drop a file or click to choose</div></div></div>
+  <aside id="results" class="hidden"></aside>
+</main>
+<footer><span id="status" role="status">Ready</span><span class="sp" style="flex:1"></span><label class="c hidden" id="goto">Line <input type="number" id="go" min="1"></label></footer>
+<input type="file" id="file" hidden>
+<script type="module" src="viewer.js"></script>
+</body>
+</html>

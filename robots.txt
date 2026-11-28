@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://adaptive-retrieval-extensions.github.io/sitemap.xml
